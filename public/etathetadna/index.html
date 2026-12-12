@@ -9,7 +9,7 @@
   // the theme belongs to the surrounding danslab.xyz page (same localStorage key)
   try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
 </script>
-<link rel="stylesheet" href="style.css?v=1.0.1.g765e785">
+<link rel="stylesheet" href="style.css?v=1.0.1.g69cff40">
 </head>
 <body>
 <header class="top">
@@ -309,8 +309,9 @@ bash system/run_md.sh system</pre><button class="btn ghost small copy" type="but
   <section id="view-cli" class="hidden">
     <div class="doc">
       <p>The same code runs from a terminal, with the steps that need AmberTools and SIRAH (the topology, the
-      simulation, the hydrogens of a backmapped trajectory) and without the browser's limits. Download the tools,
-      or only the ηθDNA 1.0 parameters for a pipeline of your own.</p>
+      simulation, the hydrogens of a backmapped trajectory) and without the browser's limits. One download holds
+      everything: the tools and the ηθDNA 1.0 parameters (<code>params/</code>, with a README that lists every file in
+      load order).</p>
       <div class="dlgrid" id="cli-downloads"><p class="hint">Loading…</p></div>
 
       <h2>Install</h2>
@@ -418,6 +419,6 @@ python build_dna_protein.py complex.pdb -o out/complex/complex     # DNA + SIRAH
 </footer>
 
 <script src="vendor/ngl.js"></script>
-<script type="module" src="app.js?v=1.0.1.g765e785"></script>
+<script type="module" src="app.js?v=1.0.1.g69cff40"></script>
 </body>
 </html>
