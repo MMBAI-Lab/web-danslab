@@ -1,10 +1,10 @@
 {
- "version": "1.0.1.g69cff40",
+ "version": "1.0.1.g9e89d12",
  "downloads": [
   {
    "file": "etathetadna-tools.zip",
-   "size": 781964,
-   "sha256": "f53dafba24f9a834efdb40eb7d04b12dee921b9346b2d73f985ae871621fc123",
+   "size": 782706,
+   "sha256": "fdbfd6c46f11059ed5cfc97cc71b0df8a13a09eadf9f0db8c71cb7abb53d5b7d",
    "files": 77,
    "title": "ηθDNA tools and parameters",
    "what": "build_dna.py, build_dna_protein.py and backmap_dna.py with the cg_dna and cg_backmap packages; the ηθDNA 1.0 parameters in params/, with a README that lists every file in load order; examples and tests"

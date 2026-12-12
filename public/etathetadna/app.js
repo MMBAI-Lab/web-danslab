@@ -34,8 +34,8 @@ function newBm() {
 // ------------------------------------------------------------------ worker
 // The deployment stamps PAGE_VERSION and the ?v= of every asset (scripts/deploy_danslab.sh);
 // locally they stay "dev".
-const PAGE_VERSION = '1.0.1.g69cff40';
-const worker = new Worker(new URL('worker.js?v=1.0.1.g69cff40', import.meta.url), { type: 'module' });
+const PAGE_VERSION = '1.0.1.g9e89d12';
+const worker = new Worker(new URL('worker.js?v=1.0.1.g9e89d12', import.meta.url), { type: 'module' });
 let seq = 0;
 const pending = new Map();
 worker.onmessage = (ev) => {
@@ -758,7 +758,13 @@ if (window.parent !== window) {
 }
 
 $('#go-cli').onclick = (ev) => { ev.preventDefault(); selectTab('cli'); };
-for (const a of $$('[data-go]')) a.onclick = (ev) => { ev.preventDefault(); selectTab(a.dataset.go); };
+for (const a of $$('[data-go]')) {
+  a.onclick = (ev) => {
+    ev.preventDefault();
+    selectTab(a.dataset.go);
+    if (a.dataset.anchor) $(`#${a.dataset.anchor}`).scrollIntoView({ block: 'start' });
+  };
+}
 
 renderMapExamples();
 renderBmExamples();

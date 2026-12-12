@@ -9,7 +9,7 @@
   // the theme belongs to the surrounding danslab.xyz page (same localStorage key)
   try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
 </script>
-<link rel="stylesheet" href="style.css?v=1.0.1.g69cff40">
+<link rel="stylesheet" href="style.css?v=1.0.1.g9e89d12">
 </head>
 <body>
 <header class="top">
@@ -292,6 +292,21 @@ bash system/run_md.sh system</pre><button class="btn ghost small copy" type="but
       SIRAH's own recipe (this app skips them).</p>
       <div class="tablewrap"><table id="model-templates"></table></div>
 
+      <h2 id="model-cite">How to cite</h2>
+      <p>Cite the release of the parameters and tools you used, and the η–θ map of DNA it is fitted to:</p>
+      <ul>
+        <li>da Rosa G, Grille L, Dans PD. ηθDNA: a coarse-grained DNA force field for AMBER and SIRAH (parameters and
+          tools), version 1.0.1. Zenodo (2026).
+          <a href="https://doi.org/10.5281/zenodo.25112701" target="_blank" rel="noopener">doi:10.5281/zenodo.25112701</a></li>
+        <li>da Rosa G, Grille L, Dans PD. Ramachandran-like conformational space for DNA. <i>J. Chem. Inf. Model.</i>
+          64, 8339–8348 (2024).
+          <a href="https://doi.org/10.1021/acs.jcim.4c01294" target="_blank" rel="noopener">doi:10.1021/acs.jcim.4c01294</a></li>
+      </ul>
+      <p class="hint">Every release is in the public repository
+      <a href="https://github.com/MMBAI-Lab/eta-theta-DNA-public" target="_blank" rel="noopener">MMBAI-Lab/eta-theta-DNA-public</a>
+      (GPL-3.0-or-later); <a href="https://doi.org/10.5281/zenodo.25112700" target="_blank" rel="noopener">doi:10.5281/zenodo.25112700</a>
+      covers all of them and resolves to the latest. A paper describing ηθDNA is in preparation.</p>
+
       <h2>References</h2>
       <ul>
         <li>da Rosa G, Grille L, Dans PD. <i>J. Chem. Inf. Model.</i> (2024): the experimental η–θ map of DNA and its
@@ -313,6 +328,11 @@ bash system/run_md.sh system</pre><button class="btn ghost small copy" type="but
       everything: the tools and the ηθDNA 1.0 parameters (<code>params/</code>, with a README that lists every file in
       load order).</p>
       <div class="dlgrid" id="cli-downloads"><p class="hint">Loading…</p></div>
+      <p id="cli-public">Every release of the tools and the parameters is in the public repository
+      <a href="https://github.com/MMBAI-Lab/eta-theta-DNA-public" target="_blank" rel="noopener">MMBAI-Lab/eta-theta-DNA-public</a>
+      (GPL-3.0-or-later), archived on Zenodo: release 1.0.1 is
+      <a href="https://doi.org/10.5281/zenodo.25112701" target="_blank" rel="noopener">doi:10.5281/zenodo.25112701</a>
+      (<a href="#" data-go="model" data-anchor="model-cite">How to cite</a>).</p>
 
       <h2>Install</h2>
       <pre>unzip etathetadna-tools.zip &amp;&amp; cd etathetadna-tools
@@ -412,6 +432,8 @@ python build_dna_protein.py complex.pdb -o out/complex/complex     # DNA + SIRAH
 <footer>
   <div class="wrap">
     <span>ηθDNA tools <span id="ver"></span></span>
+    <span><a href="https://github.com/MMBAI-Lab/eta-theta-DNA-public" target="_blank" rel="noopener">Public repository</a> ·
+      <a href="https://doi.org/10.5281/zenodo.25112700" target="_blank" rel="noopener">DOI 10.5281/zenodo.25112700</a></span>
     <span>For <a href="https://ambermd.org/" target="_blank" rel="noopener">AMBER</a> and <a href="https://www.sirahff.com/" target="_blank" rel="noopener">SIRAH</a></span>
     <span>Dans Lab · CENUR Litoral Norte, Universidad de la República</span>
     <span>Runs in your browser: your files never leave your computer. No cookies.</span>
@@ -419,6 +441,6 @@ python build_dna_protein.py complex.pdb -o out/complex/complex     # DNA + SIRAH
 </footer>
 
 <script src="vendor/ngl.js"></script>
-<script type="module" src="app.js?v=1.0.1.g69cff40"></script>
+<script type="module" src="app.js?v=1.0.1.g9e89d12"></script>
 </body>
 </html>
