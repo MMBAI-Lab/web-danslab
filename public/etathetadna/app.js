@@ -34,8 +34,8 @@ function newBm() {
 // ------------------------------------------------------------------ worker
 // The deployment stamps PAGE_VERSION and the ?v= of every asset (scripts/deploy_danslab.sh);
 // locally they stay "dev".
-const PAGE_VERSION = '1.0.0.gb5a3b95';
-const worker = new Worker(new URL('worker.js?v=1.0.0.gb5a3b95', import.meta.url), { type: 'module' });
+const PAGE_VERSION = '1.0.1.g765e785';
+const worker = new Worker(new URL('worker.js?v=1.0.1.g765e785', import.meta.url), { type: 'module' });
 let seq = 0;
 const pending = new Map();
 worker.onmessage = (ev) => {

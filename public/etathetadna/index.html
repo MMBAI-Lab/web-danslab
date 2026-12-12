@@ -9,7 +9,7 @@
   // the theme belongs to the surrounding danslab.xyz page (same localStorage key)
   try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
 </script>
-<link rel="stylesheet" href="style.css?v=1.0.0.gb5a3b95">
+<link rel="stylesheet" href="style.css?v=1.0.1.g765e785">
 </head>
 <body>
 <header class="top">
@@ -254,7 +254,7 @@ bash system/run_md.sh system</pre><button class="btn ghost small copy" type="but
       <h2>Beads</h2>
       <p>Each nucleotide keeps its phosphorus, its C4′ and the heavy atoms of the base that carry its pairing
       and stacking: they keep their positions, and the bead takes the atom's name with the base letter.
-      Charges are those of the CG library (<code>params/dna_vf.lib</code>); every nucleotide carries −1 on its P bead.</p>
+      Charges are those of the CG library (<code>params/etatheta-v1.0_dna.lib</code>); every nucleotide carries −1 on its P bead.</p>
       <div class="beadgrid" id="model-beads"></div>
       <h3>Residue names</h3>
       <table class="legend"><tbody>
@@ -262,12 +262,15 @@ bash system/run_md.sh system</pre><button class="btn ghost small copy" type="but
         <tr><td><code>GX5 AX5 TX5 CX5</code></td><td>5′ end of a strand (no phosphate)</td></tr>
         <tr><td><code>GX3 AX3 TX3 CX3</code></td><td>3′ end of a strand</td></tr>
         <tr><td><code>DG1 DA1 DT1 DC1</code></td><td>"repeat" variant: the 2nd, 4th… of a run of identical internal bases. Its atom types differ,
-          so that AMBER can tell apart the η and θ torsions of the run (<code>params/repeat.lib</code>).</td></tr>
+          so that AMBER can tell apart the η and θ torsions of the run (<code>params/etatheta-v1.0_dna_repeat.lib</code>).</td></tr>
         <tr><td><code>KW4 NW4</code></td><td>K⁺ and Na⁺ in a G-quadruplex channel (bare-ion radii towards the channel beads)</td></tr>
       </tbody></table>
 
       <h2>Force field (ηθDNA 1.0)</h2>
-      <p>Version 1.0 is the model developed as v18 (v18T29 + 3pB + KW4/NW4). On top of the tleap topology, the build applies, in this order:</p>
+      <p>Version 1.0 is the model developed as v18 (v18T29 + 3pB + KW4/NW4). Release 1.0.1 fixed two Lennard-Jones
+      pairs: the A·T Hoogsteen pair is N7–N3 (it was assigned to N6–C7 and N7–O4, which are not Hoogsteen contacts), and
+      the channel K⁺ with thymine O2 has Rmin 2.80 Å (was 3.28). The benchmark simulations used the 1.0.0 values.
+      On top of the tleap topology, the build applies, in this order:</p>
       <ol>
         <li>CMAP η/θ per base, and CMAP φ/χ per base; the proper torsions on the central P–K and K–N bonds are set to zero.</li>
         <li>Junction angles K–N–base, N–K–P and K–P–K at k = 20.</li>
@@ -415,6 +418,6 @@ python build_dna_protein.py complex.pdb -o out/complex/complex     # DNA + SIRAH
 </footer>
 
 <script src="vendor/ngl.js"></script>
-<script type="module" src="app.js?v=1.0.0.gb5a3b95"></script>
+<script type="module" src="app.js?v=1.0.1.g765e785"></script>
 </body>
 </html>
