@@ -36,7 +36,6 @@ next-env.d.ts
 # editor
 .vscode/
 .idea/
-.claude/
 
 # raw migration sources (Google Site export, archived HTML, old figures).
 # Everything else under data/ (publications.json, figures/, future content) is tracked.
