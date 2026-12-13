@@ -1,3 +1,8 @@
+// ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+// Authors: Pablo D. Dans and Gabriela da Rosa
+// Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+// SPDX-License-Identifier: GPL-3.0-or-later
+//
 // ηθDNA web app front end. All computation runs in worker.js (Pyodide, the cg_web package);
 // this file is UI only. Messages from Python come in English, each issue with a stable code.
 
@@ -34,8 +39,8 @@ function newBm() {
 // ------------------------------------------------------------------ worker
 // The deployment stamps PAGE_VERSION and the ?v= of every asset (scripts/deploy_danslab.sh);
 // locally they stay "dev".
-const PAGE_VERSION = '1.0.1.g9e89d12';
-const worker = new Worker(new URL('worker.js?v=1.0.1.g9e89d12', import.meta.url), { type: 'module' });
+const PAGE_VERSION = '1.0.2.gefadbaf';
+const worker = new Worker(new URL('worker.js?v=1.0.2.gefadbaf', import.meta.url), { type: 'module' });
 let seq = 0;
 const pending = new Map();
 worker.onmessage = (ev) => {
@@ -577,7 +582,7 @@ async function loadCli() {
     const m = await (await fetch(`downloads/manifest.json?v=${v}`, { cache: 'no-cache' })).json();
     $('#cli-downloads').innerHTML = m.downloads.map((d) => `<div class="dl"><h3>${esc(d.title)}</h3><p>${esc(d.what)}.</p>
       <a class="btn" href="downloads/${esc(d.file)}?v=${encodeURIComponent(m.version)}" download="${esc(d.file)}">Download ${esc(d.file)}</a>
-      <div class="meta">${fmt(d.size / 1e6, 1)} MB · ${d.files} files · v${esc(m.version)}<br>sha256 ${esc(d.sha256)}</div></div>`).join('');
+      <div class="meta">${fmt(d.size / 1e6, 1)} MB · ${d.files} files · ${m.release ? `release ${esc(m.release)}` : `v${esc(m.version)}`}<br>sha256 ${esc(d.sha256)}</div></div>`).join('');
   } catch (e) { $('#cli-downloads').innerHTML = '<p class="error">The downloads are not in this build (run scripts/build_web.sh).</p>'; }
   try {
     const c = await (await fetch(`cli.json?v=${v}`, { cache: 'no-cache' })).json();

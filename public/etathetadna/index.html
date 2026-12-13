@@ -9,7 +9,7 @@
   // the theme belongs to the surrounding danslab.xyz page (same localStorage key)
   try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
 </script>
-<link rel="stylesheet" href="style.css?v=1.0.1.g9e89d12">
+<link rel="stylesheet" href="style.css?v=1.0.2.gefadbaf">
 </head>
 <body>
 <header class="top">
@@ -295,9 +295,9 @@ bash system/run_md.sh system</pre><button class="btn ghost small copy" type="but
       <h2 id="model-cite">How to cite</h2>
       <p>Cite the release of the parameters and tools you used, and the η–θ map of DNA it is fitted to:</p>
       <ul>
-        <li>da Rosa G, Grille L, Dans PD. ηθDNA: a coarse-grained DNA force field for AMBER and SIRAH (parameters and
-          tools), version 1.0.1. Zenodo (2026).
-          <a href="https://doi.org/10.5281/zenodo.25112701" target="_blank" rel="noopener">doi:10.5281/zenodo.25112701</a></li>
+        <li>da Rosa G, Grille L, Roitberg AE, Dans PD. ηθDNA: a coarse-grained DNA force field for AMBER and SIRAH (parameters and
+          tools), version 1.0.2. Zenodo (2026).
+          <a href="https://doi.org/10.5281/zenodo.25166428" target="_blank" rel="noopener">doi:10.5281/zenodo.25166428</a></li>
         <li>da Rosa G, Grille L, Dans PD. Ramachandran-like conformational space for DNA. <i>J. Chem. Inf. Model.</i>
           64, 8339–8348 (2024).
           <a href="https://doi.org/10.1021/acs.jcim.4c01294" target="_blank" rel="noopener">doi:10.1021/acs.jcim.4c01294</a></li>
@@ -315,8 +315,10 @@ bash system/run_md.sh system</pre><button class="btn ghost small copy" type="but
         <li>Duarte CM, Pyle AM. Stepping through an RNA structure: a novel approach to conformational analysis. <i>J. Mol. Biol.</i> (1998).</li>
         <li>SIRAH: Dans PD <i>et al.</i> <i>J. Chem. Theory Comput.</i> (2010) for DNA; Darré L <i>et al.</i> <i>J. Chem. Theory Comput.</i> (2010) for WT4 water.</li>
       </ul>
-      <p class="hint">Authors of ηθDNA: Gabriela da Rosa, Leandro Grille and Pablo D. Dans (Dans Lab, CENUR Litoral Norte,
-      Universidad de la República, and Institut Pasteur de Montevideo), with Adrián Roitberg (University of Florida).</p>
+      <p class="hint">Authors of ηθDNA: Gabriela da Rosa, Leandro Grille, Adrián E. Roitberg and Pablo D. Dans
+      (MMBAI, CENUR Litoral Norte, Universidad de la República; Facultad de Ciencias and Facultad de Química,
+      Universidad de la República; University of Florida; Institut Pasteur de Montevideo). The tools and this app are
+      by Pablo D. Dans and Gabriela da Rosa, under GPL-3.0-or-later.</p>
     </div>
   </section>
 
@@ -330,8 +332,8 @@ bash system/run_md.sh system</pre><button class="btn ghost small copy" type="but
       <div class="dlgrid" id="cli-downloads"><p class="hint">Loading…</p></div>
       <p id="cli-public">Every release of the tools and the parameters is in the public repository
       <a href="https://github.com/MMBAI-Lab/eta-theta-DNA-public" target="_blank" rel="noopener">MMBAI-Lab/eta-theta-DNA-public</a>
-      (GPL-3.0-or-later), archived on Zenodo: release 1.0.1 is
-      <a href="https://doi.org/10.5281/zenodo.25112701" target="_blank" rel="noopener">doi:10.5281/zenodo.25112701</a>
+      (GPL-3.0-or-later), archived on Zenodo: release 1.0.2 is
+      <a href="https://doi.org/10.5281/zenodo.25166428" target="_blank" rel="noopener">doi:10.5281/zenodo.25166428</a>
       (<a href="#" data-go="model" data-anchor="model-cite">How to cite</a>).</p>
 
       <h2>Install</h2>
@@ -435,12 +437,13 @@ python build_dna_protein.py complex.pdb -o out/complex/complex     # DNA + SIRAH
     <span><a href="https://github.com/MMBAI-Lab/eta-theta-DNA-public" target="_blank" rel="noopener">Public repository</a> ·
       <a href="https://doi.org/10.5281/zenodo.25112700" target="_blank" rel="noopener">DOI 10.5281/zenodo.25112700</a></span>
     <span>For <a href="https://ambermd.org/" target="_blank" rel="noopener">AMBER</a> and <a href="https://www.sirahff.com/" target="_blank" rel="noopener">SIRAH</a></span>
+    <span>© 2026 Pablo D. Dans and Gabriela da Rosa · GPL-3.0-or-later</span>
     <span>Dans Lab · CENUR Litoral Norte, Universidad de la República</span>
     <span>Runs in your browser: your files never leave your computer. No cookies.</span>
   </div>
 </footer>
 
 <script src="vendor/ngl.js"></script>
-<script type="module" src="app.js?v=1.0.1.g9e89d12"></script>
+<script type="module" src="app.js?v=1.0.2.gefadbaf"></script>
 </body>
 </html>

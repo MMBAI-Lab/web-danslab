@@ -1,3 +1,8 @@
+// ηθDNA tools (https://github.com/MMBAI-Lab/eta-theta-DNA-public)
+// Authors: Pablo D. Dans and Gabriela da Rosa
+// Copyright (C) 2026 Pablo D. Dans and Gabriela da Rosa
+// SPDX-License-Identifier: GPL-3.0-or-later
+//
 // ηθDNA web app compute worker: self-hosted Pyodide + numpy + the cg_dna, cg_backmap and
 // cg_web packages (the same Python code as the command-line tools).
 // Messages in:  {id, name, payload}   name: see cg_web/webapi.py (CALLS)
