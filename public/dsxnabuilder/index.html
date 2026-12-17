@@ -13,7 +13,7 @@
   // the theme belongs to the surrounding danslab.xyz page (same localStorage key)
   try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
 </script>
-<link rel="stylesheet" href="style.css?v=1.0.0">
+<link rel="stylesheet" href="style.css?v=1.0.1">
 </head>
 <body>
 <header class="top">
@@ -278,9 +278,8 @@
       </div>
 
       <h2>Natural RNA modifications</h2>
-      <p>From <a href="https://github.com/cbergonzo/mod26" target="_blank" rel="noopener">mod26</a>,
-      the update of the mod08 force field for the naturally occurring modified nucleosides (Aduri
-      et al. 2007), assembled with modXNA. Click one to select it above.</p>
+      <p>The naturally occurring modified ribonucleosides, assembled with modXNA. Click one to
+      select it above.</p>
       <input type="search" id="n-search" placeholder="search: name, short name or code" aria-label="search natural modifications" spellcheck="false">
       <div class="flowtable"><table id="naturaltable"></table></div>
       <p class="hint" id="libsource"></p>
@@ -347,7 +346,7 @@
           <tr><td><code>*</code>, <code>*1</code>/<code>*S</code>, <code>*2</code>/<code>*R</code></td><td>phosphorothioate linkage. <code>*1</code> puts the sulfur on the OP1 position and builds the <b>Sp</b> diastereomer, <code>*2</code> on OP2 and builds <b>Rp</b>; the configuration is read from the built coordinates by the CIP rules and written in the PDB header. <code>*</code> alone uses PS1 (Sp) and warns</td></tr>
           <tr><td><code>^5mC</code></td><td>base modification (alias or modXNA base code)</td></tr>
           <tr><td><code>{PS2/MOE/M5C}</code></td><td>explicit modXNA backbone/sugar/base triplet (from the residue library); add <code>:C</code> for bases whose pairing letter is not tabulated</td></tr>
-          <tr><td><code>[m1A]</code></td><td>a naturally occurring RNA modification (mod26) by its short name or its residue code: <code>[m1A]</code> or <code>[1MA]</code>, <code>[Y]</code> (or <code>[Ψ]</code>) for pseudouridine, <code>[m5Cm]</code> for 5,2′-O-dimethylcytidine. The name sets sugar, base and backbone; a linkage written before it replaces the backbone. The <b>modXNA library</b> tab lists them all</td></tr>
+          <tr><td><code>[m1A]</code></td><td>a naturally occurring RNA modification by its short name or its residue code: <code>[m1A]</code> or <code>[1MA]</code>, <code>[Y]</code> (or <code>[Ψ]</code>) for pseudouridine, <code>[m5Cm]</code> for 5,2′-O-dimethylcytidine. The name sets sugar, base and backbone; a linkage written before it replaces the backbone. The <b>modXNA library</b> tab lists them all</td></tr>
         </tbody>
       </table>
       <p>In modXNA the backbone fragment of a nucleotide is its 5′ phosphate, so a linkage symbol
@@ -378,10 +377,9 @@
       <ul>
         <li>every other modXNA fragment that builds, with canonical partners (188 of the 228 bases,
           19 of the 40 sugars and 11 of the 31 backbones), at all three positions;</li>
-        <li>121 naturally occurring RNA modifications from
-          <a href="https://github.com/cbergonzo/mod26">mod26</a>, the update of the mod08 force
-          field, such as pseudouridine (<code>[Y]</code>), 1-methyladenosine (<code>[m1A]</code>)
-          and N6-isopentenyladenosine (<code>[i6A]</code>), written by name.</li>
+        <li>121 naturally occurring RNA modifications, such as pseudouridine
+          (<code>[Y]</code>), 1-methyladenosine (<code>[m1A]</code>) and
+          N6-isopentenyladenosine (<code>[i6A]</code>), written by name.</li>
       </ul>
       <p><b>Residue names.</b> Each distinct modified residue is named X01, X02, … in the PDB
       (Y01 after X99); after a build, the <b>Residue names</b> table under the structure lets you
@@ -555,6 +553,6 @@ GCGCTTAAGCGC</pre>
 </footer>
 
 <script src="vendor/ngl.js"></script>
-<script type="module" src="app.js?v=1.0.0"></script>
+<script type="module" src="app.js?v=1.0.1"></script>
 </body>
 </html>
